@@ -4,8 +4,8 @@ title: Support
 
 # Inflate support
 
-For questions, bugs or ideas, [open an issue on GitHub](https://github.com/gustavosoares/inflate-support/issues). Please include your iPhone model and iOS
-version. Issues are public, so don't include personal or health information, or attach a backup file.
+For questions, bugs or ideas, email [inflate.support@icloud.com](mailto:inflate.support@icloud.com).
+Please include your iPhone model and iOS version.
 
 ## Common questions
 

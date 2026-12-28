@@ -54,7 +54,6 @@ If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
 
-Questions: [open an issue on GitHub](https://github.com/gustavosoares/inflate-support/issues). Issues are public, so please don't include personal or
-health information.
+Questions: [inflate.support@icloud.com](mailto:inflate.support@icloud.com)
 
 [Support](../)
